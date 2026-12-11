@@ -683,6 +683,7 @@ export const work: Work[] = [
     what: "Booking software for car-rental businesses in Goa, now inviting its first partners",
     year: "2026",
     links: [
+      { label: "Build for Goa", href: "/buildforgoa" },
       { label: "WhatsApp", href: "https://wa.me/919370610551" },
       { label: "Instagram", href: "https://www.instagram.com/lopeselio_/" },
     ],
