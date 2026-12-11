@@ -679,6 +679,15 @@ export type Work = { name: string; what: string; year: string; links: Link[] };
 /** The full index of projects, shown after the story. Newest first. */
 export const work: Work[] = [
   {
+    name: "FleetGoa",
+    what: "Booking software for car-rental businesses in Goa, now inviting its first partners",
+    year: "2026",
+    links: [
+      { label: "WhatsApp", href: "https://wa.me/919370610551" },
+      { label: "Instagram", href: "https://www.instagram.com/lopeselio_/" },
+    ],
+  },
+  {
     name: "NEAR Arcade",
     what: "Nine browser games on NEAR testnet with AI rivals that hold their own accounts, and matches anyone can re-check",
     year: "2026",
