@@ -679,6 +679,15 @@ export type Work = { name: string; what: string; year: string; links: Link[] };
 /** The full index of projects, shown after the story. Newest first. */
 export const work: Work[] = [
   {
+    name: "Punnet",
+    what: "Baskets of real tokenized stocks on Base: buy one with USDC, borrow against it on weekends, or describe your own and let Claude draft it",
+    year: "2026",
+    links: [
+      { label: "Open Punnet", href: "https://punnet.lopeselio.online" },
+      { label: "GitHub", href: "https://github.com/lopeselio/base-stocks" },
+    ],
+  },
+  {
     name: "FleetGoa",
     what: "Booking software for car-rental businesses in Goa, now inviting its first partners",
     year: "2026",
