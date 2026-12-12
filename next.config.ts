@@ -4,6 +4,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "export",
   images: { unoptimized: true },
+  // Next.js upgrade reminders during dev/build: only for security advisories.
+  experimental: { agentUpgrade: "security" },
 };
 
 export default nextConfig;
