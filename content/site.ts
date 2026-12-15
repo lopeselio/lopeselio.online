@@ -679,6 +679,15 @@ export type Work = { name: string; what: string; year: string; links: Link[] };
 /** The full index of projects, shown after the story. Newest first. */
 export const work: Work[] = [
   {
+    name: "Exit Value",
+    what: "What your Solana wallet is really worth on the way out: slippage-adjusted exit value for long-tail tokens, trap radar and a safe exit plan",
+    year: "2026",
+    links: [
+      { label: "Try it", href: "https://exit-value-seven.vercel.app" },
+      { label: "GitHub", href: "https://github.com/lopeselio/exit-value" },
+    ],
+  },
+  {
     name: "Signalfire on Solana",
     what: "Attention tokens whose trading fees can only fund a startup's marketing, plus sourced evidence about the team for investors (devnet)",
     year: "2026",
