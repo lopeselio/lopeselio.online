@@ -705,7 +705,7 @@ export const work: Work[] = [
       { label: "GitHub", href: "https://github.com/lopeselio/terrace-solana" },
       { label: "Resolver", href: "https://github.com/lopeselio/terrace-resolver" },
       { label: "MCP", href: "https://www.npmjs.com/package/terrace-solana-mcp" },
-      { label: "Launch", href: "https://x.com/ElioCodes/status/2130387628696666536" },
+      { label: "Thread", href: "https://x.com/ElioCodes/status/2130387628696666536" },
     ],
   },
   {
