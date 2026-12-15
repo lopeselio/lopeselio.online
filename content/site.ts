@@ -679,6 +679,15 @@ export type Work = { name: string; what: string; year: string; links: Link[] };
 /** The full index of projects, shown after the story. Newest first. */
 export const work: Work[] = [
   {
+    name: "SolanaCloud",
+    what: "Private AI inference in confidential VMs: every answer carries a signed receipt, and a Solana program pays operators only for receipts it verifies",
+    year: "2026",
+    links: [
+      { label: "Open SolanaCloud", href: "https://solanacloud.dev" },
+      { label: "GitHub", href: "https://github.com/lopeselio/solanacloud" },
+    ],
+  },
+  {
     name: "Exit Value",
     what: "What your Solana wallet is really worth on the way out: slippage-adjusted exit value for long-tail tokens, trap radar and a safe exit plan",
     year: "2026",
