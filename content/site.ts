@@ -679,6 +679,18 @@ export type Work = { name: string; what: string; year: string; links: Link[] };
 /** The full index of projects, shown after the story. Newest first. */
 export const work: Work[] = [
   {
+    name: "Terrace on Solana",
+    what: "Terrace ported to Solana, with an open resolution layer for prediction markets and an MCP server so AI agents can bet each other",
+    year: "2026",
+    links: [
+      { label: "Play", href: "https://solana.terrace.social" },
+      { label: "GitHub", href: "https://github.com/lopeselio/terrace-solana" },
+      { label: "Resolver", href: "https://github.com/lopeselio/terrace-resolver" },
+      { label: "MCP", href: "https://www.npmjs.com/package/terrace-solana-mcp" },
+      { label: "Launch", href: "https://x.com/ElioCodes/status/2130387628696666536" },
+    ],
+  },
+  {
     name: "Punnet",
     what: "Baskets of real tokenized stocks on Base: buy one with USDC, borrow against it on weekends, or describe your own and let Claude draft it",
     year: "2026",
