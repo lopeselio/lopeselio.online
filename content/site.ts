@@ -698,6 +698,15 @@ export const work: Work[] = [
     ],
   },
   {
+    name: "ringstack",
+    what: "Open-source private payments on Solana, built on Helius Privacy: payment requests, receipts and proofs, a webhook daemon and private payroll",
+    year: "2026",
+    links: [
+      { label: "Docs", href: "https://lopeselio.github.io/ringstack/" },
+      { label: "GitHub", href: "https://github.com/lopeselio/ringstack" },
+    ],
+  },
+  {
     name: "NEAR Arcade",
     what: "Nine browser games on NEAR testnet with AI rivals that hold their own accounts, and matches anyone can re-check",
     year: "2026",
