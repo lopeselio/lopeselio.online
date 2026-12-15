@@ -697,12 +697,6 @@ export const work: Work[] = [
     ],
   },
   {
-    name: "Signalfire on Solana",
-    what: "Attention tokens whose trading fees can only fund a startup's marketing, plus sourced evidence about the team for investors (devnet)",
-    year: "2026",
-    links: [{ label: "GitHub", href: "https://github.com/lopeselio/signalfire-solana" }],
-  },
-  {
     name: "Terrace on Solana",
     what: "Terrace ported to Solana, with an open resolution layer for prediction markets and an MCP server so AI agents can bet each other",
     year: "2026",
