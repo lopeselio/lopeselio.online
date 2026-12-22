@@ -702,6 +702,7 @@ export const work: Work[] = [
     year: "2026",
     links: [
       { label: "Try it", href: "https://exit-value-seven.vercel.app" },
+      { label: "Write-up", href: "/blogs/exit-value" },
       { label: "GitHub", href: "https://github.com/lopeselio/exit-value" },
     ],
   },
