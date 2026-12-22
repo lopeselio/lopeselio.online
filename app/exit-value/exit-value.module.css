@@ -1,0 +1,31 @@
+/* lopeselio.online/exit-value: the Exit Value build write-up. Uses the site tokens from globals.css. */
+
+.main { zoom: 1; }
+.wrap { max-width: 760px; margin: 0 auto; padding-inline: 24px; }
+
+.top { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding-block: 22px; }
+.brand { font-family: var(--display); font-weight: 800; font-size: 22px; text-decoration: none; }
+.brand span { color: var(--signal); }
+.nav { display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; }
+.nav a { color: var(--muted); text-decoration: none; }
+.nav a:hover { color: var(--text); }
+
+.head { padding-block: 40px 28px; display: flex; flex-direction: column; gap: 18px; }
+.head h1 { font-family: var(--display); font-size: clamp(34px, 5vw, 52px); line-height: 1.06; letter-spacing: -.02em; margin: 0; }
+.meta { color: var(--muted); font-size: 15px; }
+.meta a { color: var(--text); }
+.cover { width: 100%; height: auto; border-radius: 16px; display: block; }
+
+.body { font-size: 18px; line-height: 1.7; padding-bottom: 96px; overflow-wrap: anywhere; }
+.body p, .body ul, .body ol { margin: 0 0 1.1em; }
+.body ul { list-style: disc; padding-left: 1.4em; }
+.body ol { list-style: decimal; padding-left: 1.4em; }
+.body li { margin-bottom: .45em; display: list-item; }
+.body h2 { font-family: var(--display); font-size: clamp(24px, 3vw, 30px); line-height: 1.2; margin: 1.8em 0 .7em; }
+.body a { color: var(--signal); }
+.body strong { color: #fff; }
+.body code { font-size: .88em; background: var(--bg-raised); border: 1px solid var(--line); border-radius: 6px; padding: 2px 6px; }
+.body hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+.body figure { margin: 1.8em 0; }
+.body figure img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.body figcaption { color: var(--muted); font-size: 15px; line-height: 1.55; margin-top: 10px; }
