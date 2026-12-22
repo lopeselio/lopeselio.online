@@ -76,7 +76,7 @@ export default function TwoSidesPage() {
               How it works
             </a>
           </div>
-          <p className={`${s.muted} ${s.small}`}>Free on iPhone and iPad. Android is coming soon to Google Play.</p>
+          <p className={`${s.muted} ${s.small}`}>Free on iPhone and iPad. On Android? <Link href="/two-sides/android">Join the beta</Link>.</p>
         </div>
         <div className={s.heroShot}>
           <img src="/two-sides/2-guess.jpg" alt="Two Sides asking what percent of the other side agrees with a statement" width={720} height={1280} />
@@ -162,7 +162,10 @@ export default function TwoSidesPage() {
       <section className={s.section}>
         <div className={s.wrap}>
           <h2>Play today&apos;s divide.</h2>
-          <p>Free on the App Store. Android is on its way to Google Play.</p>
+          <p>
+            Free on the App Store. On Android, <Link href="/two-sides/android">join the beta</Link> and help it launch on
+            Google Play.
+          </p>
           <div className={s.row}>
             <a href={APP_STORE} className={s.btn} target="_blank" rel="noopener">
               Download on the App Store
