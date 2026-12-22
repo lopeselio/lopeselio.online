@@ -55,6 +55,7 @@ export default function Home() {
         <nav aria-label="Quick links">
           <a href="#run">Story</a>
           <a href="#work">Work</a>
+          <a href="/blogs">Blog</a>
           <a href="#contact">Contact</a>
           <a href={profile.cv} download>
             CV
