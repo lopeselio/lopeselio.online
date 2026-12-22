@@ -679,6 +679,15 @@ export type Work = { name: string; what: string; year: string; links: Link[] };
 /** The full index of projects, shown after the story. Newest first. */
 export const work: Work[] = [
   {
+    name: "Two Sides",
+    what: "A two-minute daily game about empathy: pick your side of today's divide, then guess what the other side really thinks. Live on the App Store",
+    year: "2026",
+    links: [
+      { label: "About", href: "/two-sides" },
+      { label: "App Store", href: "https://apps.apple.com/app/id6848215522" },
+    ],
+  },
+  {
     name: "SolanaCloud",
     what: "Private AI inference in confidential VMs: every answer carries a signed receipt, and a Solana program pays operators only for receipts it verifies",
     year: "2026",
