@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "Is it on Android?",
-    a: "It's coming to Google Play soon. It's on iPhone and iPad now.",
+    a: "It's in beta on Google Play. Join at lopeselio.online/two-sides/android to play it before launch.",
   },
 ];
 
