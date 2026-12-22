@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import s from "./exit-value.module.css";
+import s from "../blog.module.css";
 import { articleHtml } from "./article";
+import { formatDate, posts } from "../posts";
 
-// lopeselio.online/exit-value: how Exit Value was built for the CoinGecko x Superteam Long Tail hackathon.
+// lopeselio.online/blogs/exit-value: how Exit Value was built for the CoinGecko x Superteam Long Tail hackathon.
 
-const title = "Your Solana Wallet Is Lying About What You Can Actually Sell: Building Exit Value with CoinGecko API";
-const description =
-  "How I priced Solana wallets, loans and LP positions at what they'd actually sell for, using CoinGecko onchain data, Jupiter quotes and Solana RPC.";
-const url = "https://lopeselio.online/exit-value";
-const published = "2026-12-22";
+const post = posts.find((p) => p.slug === "exit-value")!;
+const { title, description } = post;
+const url = "https://lopeselio.online/blogs/exit-value";
+const published = post.date;
 const xPost = "https://x.com/ElioCodes/status/2135412858997649556";
 
 export const metadata: Metadata = {
   title: `${title} · lopeselio.online`,
   description,
-  alternates: { canonical: "/exit-value" },
+  alternates: { canonical: "/blogs/exit-value" },
   openGraph: {
     title,
     description,
@@ -50,6 +50,7 @@ export default function ExitValuePage() {
           lopeselio<span>.online</span>
         </Link>
         <nav aria-label="Exit Value" className={s.nav}>
+          <Link href="/blogs">Blog</Link>
           <a href="https://exit-value-seven.vercel.app" target="_blank" rel="noopener">Live app</a>
           <a href="https://github.com/lopeselio/exit-value" target="_blank" rel="noopener">Code</a>
           <a href={xPost} target="_blank" rel="noopener">On X</a>
@@ -60,7 +61,7 @@ export default function ExitValuePage() {
         <div className={s.head}>
           <h1>{title}</h1>
           <p className={s.meta}>
-            By <Link href="/">Elio Jordan Lopes</Link> · 22 December 2026 · Also published on{" "}
+            By <Link href="/">Elio Jordan Lopes</Link> · {formatDate(post.date)} · Also published on{" "}
             <a href={xPost} target="_blank" rel="noopener">X</a>
           </p>
           <img className={s.cover} src="/exit-value/header.jpg" alt="Exit Value: $11.4M on paper, $6.25M if you sell. Built on the CoinGecko API for Superteam." width={1500} height={600} />
