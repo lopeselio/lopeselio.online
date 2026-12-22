@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://lopeselio.online/blogs", changeFrequency: "monthly", priority: 0.7 },
     { url: "https://lopeselio.online/blogs/exit-value", changeFrequency: "yearly", priority: 0.7 },
     { url: "https://lopeselio.online/two-sides", changeFrequency: "monthly", priority: 0.8 },
+    { url: "https://lopeselio.online/two-sides/android", changeFrequency: "monthly", priority: 0.5 },
     { url: "https://lopeselio.online/two-sides/support", changeFrequency: "yearly", priority: 0.4 },
     { url: "https://lopeselio.online/two-sides/privacy", changeFrequency: "yearly", priority: 0.3 },
     { url: "https://lopeselio.online/two-sides/terms", changeFrequency: "yearly", priority: 0.3 },
